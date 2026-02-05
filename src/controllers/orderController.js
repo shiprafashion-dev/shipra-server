@@ -20,7 +20,6 @@ export const createOrder = async (req, res) => {
 
     // 2. Insert items into order_items table
     const itemSql = `
-      INSERT INTO public.order_items (order_id, product_id, quantity, price_at_purchase)
       VALUES ($1, $2, $3, $4);
     `;
 
@@ -48,11 +47,7 @@ export const updateOrderStatus = async (req, res) => {
 
   try {
     const updated = await query(
-      `UPDATE public.orders 
-       SET status = COALESCE($1, status), 
-           payment_status = COALESCE($2, payment_status),
-           updated_at = NOW()
-       WHERE order_id = $3 RETURNING *`,
+      
       [status, payment_status, id]
     );
 

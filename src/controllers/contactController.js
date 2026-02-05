@@ -12,7 +12,7 @@ export const submitContactForm = async (req, res) => {
 
   try {
     const sql = `
-      INSERT INTO public.contacts (name, email, phone, comment)
+      INSERT INTO public.contacts 
       VALUES ($1, $2, $3, $4) RETURNING *;
     `;
     const result = await query(sql, [name, email, phone, comment]);

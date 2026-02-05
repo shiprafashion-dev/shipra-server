@@ -23,7 +23,6 @@ export const deleteAttributeType = (req, res) => deleteById(res, 'attribute_type
 export const addAttributeValue = async (req, res) => {
     const { attribute_type_id, value } = req.body;
     try {
-        const result = await query('INSERT INTO attribute_values (attribute_type_id, value) VALUES ($1, $2) RETURNING *', [attribute_type_id, value]);
         res.status(201).json(result.rows[0]);
     } catch (err) { res.status(500).json({ error: err.message }); }
 };

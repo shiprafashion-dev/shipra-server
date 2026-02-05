@@ -150,7 +150,7 @@ export const removeFromCart = async (req, res) => {
 
   try {
     const result = await query(
-      "DELETE FROM public.cart_items WHERE cart_item_id = $1 AND user_id = $2 RETURNING *",
+      "DELETE FROM public.cart_items WHERE  = $1 AND user_id = $2 RETURNING *",
       [id, userId]
     );
 

@@ -22,7 +22,7 @@ export const createCategory = async (req, res) => {
 
   try {
     const sql = `
-      INSERT INTO public.categories (name, slug)
+      INSERT INTO public (name, slug)
       VALUES ($1, $2)
       RETURNING *;
     `;
