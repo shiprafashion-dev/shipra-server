@@ -1,0 +1,6 @@
+handle,title,vendor,tags,price,inventory_quantity,sku,category_id,subcategory_id,product_type_id,status
+women-tshirt-01,Cotton V-Neck T-shirt,Shipra,"summer, cotton",599.00,100,TSH-001,7,1,1,active
+men-shirt-01,Formal White Shirt,Shipra,"formal, white",1299.00,50,SHR-001,6,2,2,active
+kids-dress-01,Summer Floral Dress,Shipra,"kids, floral",899.00,30,KDS-001,8,3,3,active
+cushion-cover-01,Velvet Cushion Cover,Shipra,"home, velvet",299.00,200,HOM-001,9,4,4,active
+silk-saree-01,Banarasi Silk Saree,Shipra,"ethnic, silk",4500.00,10,SAR-001,4,5,5,active
